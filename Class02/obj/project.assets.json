@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy_Test\\Class02\\2024CSStudy.csproj",
+      "projectUniqueName": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy\\Class02\\2024CSStudy.csproj",
       "projectName": "2024CSStudy",
-      "projectPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy_Test\\Class02\\2024CSStudy.csproj",
+      "projectPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy\\Class02\\2024CSStudy.csproj",
       "packagesPath": "C:\\Users\\mom11\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy_Test\\Class02\\obj\\",
+      "outputPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy\\Class02\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

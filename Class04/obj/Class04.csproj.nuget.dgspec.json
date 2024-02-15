@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy_Test\\Class04\\Class04.csproj": {}
+    "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy\\Class04\\Class04.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy_Test\\Class04\\Class04.csproj": {
+    "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy\\Class04\\Class04.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy_Test\\Class04\\Class04.csproj",
+        "projectUniqueName": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy\\Class04\\Class04.csproj",
         "projectName": "Class04",
-        "projectPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy_Test\\Class04\\Class04.csproj",
+        "projectPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy\\Class04\\Class04.csproj",
         "packagesPath": "C:\\Users\\mom11\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy_Test\\Class04\\obj\\",
+        "outputPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\CSStudy\\Class04\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
