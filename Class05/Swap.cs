@@ -26,13 +26,13 @@ namespace Class05
         // public int PlayerValue
         // public int ComputerValue
 
-        public void Initialize()
+        private void Initialize()
         {
             playerValue = rand.Next(1, 7); // 1 ~ 6의 값을 랜덤으로 받아올 수 있다.
             computerValue = rand.Next(1, 7);
         }
 
-        public void SwapValue()
+        private void SwapValue()
         {
             // player의 값과 computer의 값을 변경하는 코드를 작성.
             int temp = playerValue;
@@ -42,25 +42,36 @@ namespace Class05
 
         // SwapValue 기능을 유저가 사용할 지 말지 선택하는 기능을 한번 만들어 보세요.
 
-        public void SelectValue()
+        private void SelectValue()
         {
-
+            int input;
+            Console.WriteLine($"현재 플레이어의 값 : {playerValue}");
+            Console.WriteLine("1. 저장 2. 교체");
+            Console.Write(">> ");
+            input = int.Parse(Console.ReadLine());
+            Console.WriteLine(input);
+            if (input == 2)
+                SwapValue();
         }
 
-        public void ShowResult()
+        private void ShowResult()
         {
+            Console.Clear();
+            Console.WriteLine($"플레이어의 값 : {playerValue} 컴퓨터의 값 : {computerValue}");
+            Thread.Sleep(500);
             if (playerValue > computerValue)
-            {
-
-            }
+                Console.WriteLine("게임에서 승리하였습니다.");
             else if (playerValue < computerValue) 
-            {
-            }
+                Console.WriteLine("게임에서 패배하였습니다.");
             else if (playerValue == computerValue)
-            {
-   
-            }
+                Console.WriteLine("무승부");
         }
 
+        public void Progress()
+        {
+            Initialize();
+            SelectValue();
+            ShowResult();
+        }
     }
 }

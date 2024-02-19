@@ -12,3 +12,10 @@ C:\Users\mom11\OneDrive\Desktop\CSStudy_Test\Class04\obj\Debug\net6.0\refint\Cla
 C:\Users\mom11\OneDrive\Desktop\CSStudy_Test\Class04\obj\Debug\net6.0\Class04.pdb
 C:\Users\mom11\OneDrive\Desktop\CSStudy_Test\Class04\obj\Debug\net6.0\Class04.genruntimeconfig.cache
 C:\Users\mom11\OneDrive\Desktop\CSStudy_Test\Class04\obj\Debug\net6.0\ref\Class04.dll
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class04\obj\Debug\net6.0\Class04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class04\obj\Debug\net6.0\Class04.AssemblyInfoInputs.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class04\obj\Debug\net6.0\Class04.AssemblyInfo.cs
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class04\obj\Debug\net6.0\Class04.csproj.CoreCompileInputs.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class04\obj\Debug\net6.0\Class04.dll
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class04\obj\Debug\net6.0\refint\Class04.dll
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class04\obj\Debug\net6.0\Class04.pdb
