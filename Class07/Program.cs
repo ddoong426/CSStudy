@@ -9,14 +9,9 @@
 
         static void Main(string[] args)
         {
-            IAttackable attack = new Marine();
-            IAttackable attack2 = new Ghost();
+            Console.WriteLine("2024.02.20 예시");
 
-            UnitManager unitManager = new UnitManager(attack);
-            unitManager.UnitAttackExecute();
-
-            UnitManager ghostManager = new UnitManager(attack2);
-            ghostManager.UnitAttackExecute();
+            UserManager userManager = new UserManager();
         }
     }
 }

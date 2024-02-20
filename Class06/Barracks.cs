@@ -137,13 +137,19 @@ namespace Class06
 
         public void Attack() { } // 이렇게 선언하면 유닛이지만 공격할 수 없는 유닛은 구현할 수 없다.
     }
-
+    
     class Marine : Unit
     {
-        // 공격, 스킬, 움직임, stop, hold, patrol
-        public override void Move() 
-        {
-        }
+        // 이동, 정지 기능
+        // 모든 유닛이 공통적으로 가져야만 하는 기능만 선언한다.
+        // 모든 유닛은 이동할 수 있다.
+        // 특정 유닛은 Move를 하지만 추가 기능이 있으면 좋겠다. => virtual 키워드를 선언해준다.
+        public virtual void Move() { }
+
+        // 모든 유닛은 공격할 수 있는가? => 메딕같이 공격할 수 없는 유닛도 있다.
+        // 공통적이지 않은 기능이기 때문에 Unit 클래스에서 선언하면 안된다. => 
+
+        public void Attack() { } // 이렇게 선언하면 유닛이지만 공격할 수 없는 유닛은 구현할 수 없다.
     }
 
     class Firebat : Unit
