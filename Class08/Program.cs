@@ -47,7 +47,7 @@ namespace Class08
         // Object Current (get;)    : 현재 컬렉션의 오쇼를 반환합니다.
 
         // 2. IEnumerable 타입
-        // IEnumable 인터페이스를 상속받고 내부적으로 IEnumerator 인터페이스를 상속받고 있는 클래스가 구현되어 있는 자료형.
+        // IEnumerable 인터페이스를 상속받고 내부적으로 IEnumerator 인터페이스를 상속받고 있는 클래스가 구현되어 있는 자료형.
         // 공통된 데이터 타입을 반복문으로 실행하여 Enumerator를 반환하고 내부적으로 MoveNext boolean 타입이 false가 될 때까지
         // 반복하는 작업을 한다.
 
