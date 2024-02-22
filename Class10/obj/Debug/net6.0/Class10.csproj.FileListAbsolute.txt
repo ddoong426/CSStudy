@@ -1,0 +1,14 @@
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\obj\Debug\net6.0\Class10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\obj\Debug\net6.0\Class10.AssemblyInfoInputs.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\obj\Debug\net6.0\Class10.AssemblyInfo.cs
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\obj\Debug\net6.0\Class10.csproj.CoreCompileInputs.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\bin\Debug\net6.0\Class10.exe
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\bin\Debug\net6.0\Class10.deps.json
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\bin\Debug\net6.0\Class10.runtimeconfig.json
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\bin\Debug\net6.0\Class10.dll
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\bin\Debug\net6.0\Class10.pdb
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\obj\Debug\net6.0\Class10.dll
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\obj\Debug\net6.0\refint\Class10.dll
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\obj\Debug\net6.0\Class10.pdb
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\obj\Debug\net6.0\Class10.genruntimeconfig.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Class10\obj\Debug\net6.0\ref\Class10.dll
