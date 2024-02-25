@@ -41,6 +41,7 @@ namespace Class10
         {
             private int number;
             private string name;
+            (double, int) A = (2, 3);
 
             public TupleClass(int number, string name) 
             {

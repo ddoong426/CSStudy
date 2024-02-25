@@ -1,0 +1,9 @@
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Calculator\bin\Debug\Calculator.exe.config
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Calculator\bin\Debug\Calculator.exe
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Calculator\bin\Debug\Calculator.pdb
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Calculator\obj\Debug\Calculator.Properties.Resources.resources
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Calculator\obj\Debug\Calculator.csproj.GenerateResource.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Calculator\obj\Debug\Calculator.exe
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Calculator\obj\Debug\Calculator.pdb

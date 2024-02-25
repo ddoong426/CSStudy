@@ -69,7 +69,7 @@ namespace Class10
         // 클래스를 호출하여 원하는 곳에다가 몬스터의 데이터를 추출하여 사용할 수 있게 되는 겁니다.
         public void DictionaryExample()
         {
-            Dictionary<long, Monster> dic = new Dictionary<long, Monster>();
+            Dictionary<long, string> dic = new Dictionary<long, string>();
 
             // 실제 게임에서 사용되는 예시
             // value가 갖고있는 ID값을 -> long, ulong

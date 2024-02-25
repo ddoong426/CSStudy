@@ -59,6 +59,12 @@ namespace Class10
             return array[index];
         }
     }
+    class Array_float
+    {
+        private float[] array;
+
+        public float GetElement(int index) { return array[index]; }
+    }
 
     class Array_Generic<T>
     {
@@ -145,7 +151,21 @@ namespace Class10
         static void Test()
         {
             // 가변 배열을 C#에서 클래스로 만든 ArrayList 예시
+            // ArrayList뿐만 아니라 Collections 클래스에 내장된 자료 구조(컬렉션)들은 매개 변수를 object 타입으로 받는다.
 
+
+            ArrayList arrayList = new ArrayList();
+
+            // ArrayList내부에서 요소를 추가해주는 Add 메소드는 object를 매개변수로 사용하고 있다.
+
+            arrayList.Add(1);
+            arrayList.Add("한글");
+            arrayList.Add('c');
+            arrayList.Add(0.5f);
+
+            // 컬렉션 클래스를 통해서 자료구조를 사용할 수 있게 되었지만
+            // 컬렉션 클래스가 매개변수로 object 타입을 사용하기 때문에 성능 상으로 문제가 있을 수 잇다는 것을 파악하였습니다.
+            // 이를 해결하기 위한 방법으로 일반화 프로그래밍 C# 지원해주는 Generic에 대해서 학습하도록 하겠습니다.
         }
 
         static void Main(string[] args)
