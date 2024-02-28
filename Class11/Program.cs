@@ -62,16 +62,28 @@ namespace Class11
 
         static void Main(string[] args)
         {
-            DelegateExample delegateExample = new DelegateExample();
-            delegateExample.Execute();
+            // DelegateExample delegateExample = new DelegateExample();
+            // delegateExample.Execute();
 
-            Event_Class event_Class = new Event_Class();
-            event_Class.Main2();
+            // Event_Class event_Class = new Event_Class();
+            // event_Class.Main2();
 
-            for(int i=0; i<30; i++)
-            {
-                event_Class.DoSomeThing(i);
-            }
+            // for(int i=0; i<30; i++)
+            // {
+            //event_Class.DoSomeThing(i);
+            // }
+
+            Bank bank = new Bank(1000);
+
+            Player player = new Player(500, bank.Balance);
+
+            bank.mydelegate += player.DecreasePlayerMoney;
+
+            bank.DecreaseBalance(500);
+
+            bank.mydelegate(100);
+
+            // bank.mydelegate.Invoke();
         }
     }
 }
