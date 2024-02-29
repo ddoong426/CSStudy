@@ -53,7 +53,7 @@ namespace Calculator
             {
                 if(secondValue == 0)
                 {
-                    MessageBox.Show("첫 번째 데이터에는 알려줄 정보를 입력하는 내용", "메세지 박스의 제목을 입력", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    // MessageBox.Show("첫 번째 데이터에는 알려줄 정보를 입력하는 내용", "메세지 박스의 제목을 입력", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                     MessageBox.Show("0으로는 숫자를 나눌 수 없습니다.", "나누기의 에러", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     return;
@@ -66,8 +66,15 @@ namespace Calculator
             }
             else if (currentOperator == Operators.Result)
             {
+                MessageBox.Show("현재 버전에서는 결과 버튼으로 이전 데이터를 불러 올 수 없습니다.", "연속된 결과 사용 불가능", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
                 // 기존의 계산기 같은 경우에는 
             }
+
+            currentOperator = Operators.Result;
+
+            explain.Text = firstValue.ToString();
+
         }
 
         private void button_AllClear_Click(object sender, EventArgs e)
@@ -75,14 +82,20 @@ namespace Calculator
             firstValue = 0;
             secondValue = 0;
             currentOperator = Operators.None;
+            display.Text = "0";
+            explain.Text = "0";
         }
 
         private void button_0_Click(object sender, EventArgs e)
         {
-            if(operatorChangeFlag)
+            if(operatorChangeFlag || display.Text == "0")
             {
                 display.Text = "0";
                 operatorChangeFlag = false;
+            }
+            else
+            {
+                display.Text += "0";
             }
         }
 
@@ -103,6 +116,8 @@ namespace Calculator
             firstValue = double.Parse(display.Text);
             currentOperator = Operators.Divide;
             operatorChangeFlag = true;
+
+            explain.Text = display.Text + "÷";
         }
 
         private void button_1_Click(object sender, EventArgs e)
@@ -125,6 +140,8 @@ namespace Calculator
             firstValue = double.Parse(display.Text);
             currentOperator = Operators.Multiply;
             operatorChangeFlag = true;
+
+            explain.Text = display.Text + "×";
         }
 
         private void button_4_Click(object sender, EventArgs e)
@@ -147,6 +164,8 @@ namespace Calculator
             firstValue = double.Parse(display.Text);
             currentOperator = Operators.Subtract;
             operatorChangeFlag = true;
+
+            explain.Text = display.Text + "-";
         }
 
         private void button_8_Click(object sender, EventArgs e)
@@ -170,7 +189,7 @@ namespace Calculator
 
         private void button_7_Click(object sender, EventArgs e)
         {
-            display.Text = "7";
+            ReturnStringToDouble("7");
         }
 
         private void display_Click(object sender, EventArgs e)

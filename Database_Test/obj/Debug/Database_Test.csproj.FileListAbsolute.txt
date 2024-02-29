@@ -1,0 +1,10 @@
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\bin\Debug\Database_Test.exe.config
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\bin\Debug\Database_Test.exe
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\bin\Debug\Database_Test.pdb
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\obj\Debug\Database_Test.csproj.AssemblyReference.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\obj\Debug\Database_Test.Form1.resources
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\obj\Debug\Database_Test.Properties.Resources.resources
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\obj\Debug\Database_Test.csproj.GenerateResource.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\obj\Debug\Database_Test.csproj.CoreCompileInputs.cache
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\obj\Debug\Database_Test.exe
+C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\obj\Debug\Database_Test.pdb
