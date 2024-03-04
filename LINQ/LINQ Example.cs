@@ -81,9 +81,9 @@ namespace LINQ
         {
             AttackInfo[] attackInfos =
             {
-                new AttackInfo(){Name="이단 베기", AttackValues=new int[]{20,25 } },
-                new AttackInfo(){Name="좌우 베기", AttackValues=new int[]{20,25 } },
-                new AttackInfo(){Name="상하단 베기", AttackValues=new int[]{20,25 } }
+                new AttackInfo(){Name="이단 베기", AttackValues = new int[]{ 20, 25 } },
+                new AttackInfo(){Name="좌우 베기", AttackValues = new int[]{ 20, 25 } },
+                new AttackInfo(){Name="상하단 베기", AttackValues = new int[]{ 20, 25 } }
             };
 
             // attackInfo에서 value의 값이 30 이상인 데이터 중에서

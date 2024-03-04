@@ -123,57 +123,17 @@ namespace Database_Test
 
         private void buttonSave_Click(object sender, EventArgs e)
         {
-            TextWriter writer = new StreamWriter(@"C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\Sample\Text.txt");
+            DataManager.SaveToJson(DataGridViewInfo, @""/*파일 경로 */, ListBox.Text);
 
-            for(int i=0; i<DataGridViewInfo.Rows.Count - 1; i++)
-            {
-                for(int j=0; j<DataGridViewInfo.Columns.Count; j++)
-                {
-                    writer.Write("\t" + DataGridViewInfo.Rows[i].Cells[j].Value.ToString() + "\t" + "|");
-                }
-
-                writer.WriteLine();
-            }
-
-            writer.Close();
-            MessageBox.Show("데이터가 출력되었음.");
+            MessageBox.Show("Json 데이터가 저장되었음.");
         }
 
         private void buttonLoad_Click(object sender, EventArgs e)
         {
-            StreamReader reader= new StreamReader(@"C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\Sample\Text.txt");
-
-            string[] lines = File.ReadAllLines(@"C:\Users\mom11\OneDrive\Desktop\CSStudy\Database_Test\Sample\Text.txt");
-
-            // Seperator 어떤 것으로 하냐에 따라서 Format 형식이 바뀐다.
-            DataGridViewInfo.ColumnCount = lines[0].Split('|').Length;
-
-            DataTable dt = new DataTable("1지역");
-            dt = new DataTable(ListBox.Text);
+            DataTable dt = DataManager.LoadToJson(@""/*파일 경로*/).dt;
+            dt.TableName = DataManager.LoadToJson(@""/*파일 경로*/).tableName;
             ds.Tables.Add(dt);
 
-            DataColumn columnID = new DataColumn("ID", typeof(string));
-            DataColumn columnName = new DataColumn("Name", typeof(string));
-            DataColumn columnRace = new DataColumn("Race", typeof(string));
-            DataColumn columnRegion = new DataColumn("Region", typeof(string));
-
-            dt.Columns.Add(columnID);
-            dt.Columns.Add(columnName);
-            dt.Columns.Add(columnRace);
-            dt.Columns.Add(columnRegion);
-
-            foreach (string line in lines)
-            {
-                string[] values = line.Split('|');
-
-                DataRow row = dt.NewRow();
-                row["ID"] = values[0];
-                row["Name"] = values[1];
-                row["Race"] = values[2];
-                row["Region"] = values[3];
-
-                ds.Tables[ListBox.Text].Rows.Add(row);
-            }
 
             ViewRefresh();
         }
